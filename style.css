@@ -1,0 +1,75 @@
+*{
+ margin: 0;
+    padding: 0;
+}
+.nav{
+    background-color: rgb(4, 4, 4);
+    display: flex;
+    justify-content:space-between;
+    padding: 0 60px;
+    align-items: center;
+   
+
+}
+.list{
+display: flex;
+}
+.logo h2{
+    color: aliceblue;
+}
+ul{
+    display: flex;
+    text-transform: none;
+    
+   
+}
+li{
+padding-left: 40px;
+list-style: none;
+text-transform: uppercase;
+color: rgba(240, 248, 255, 0.648);
+}
+.fa-solid{
+color: rgba(253, 250, 250, 0.762);
+
+}
+
+
+
+
+li .dot::before {
+    content: "";
+    display: inline-block;
+    height: 8px;
+    width: 8px;
+    background-color: rgb(210, 22, 22);
+    border-radius: 50%;
+    margin-right: 7px; /* لإبعاد النقطة عن النص */
+     animation: bounce 2s infinite;
+
+}
+@keyframes bounce {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.3; }
+}
+.logo{
+    display: flex;
+    align-items: center;
+}
+.logo span{
+    color: brown;
+}
+img{
+    height: 60px;
+    height: 60px;
+}
+@media (max-width: 768px) {
+ul{
+   display: none;
+    
+   
+}
+ul i{
+    display: block;
+}
+}
